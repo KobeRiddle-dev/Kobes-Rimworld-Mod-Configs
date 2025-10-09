@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="BetterArchitect.BetterArchitectSettings">
+		<menuHeight>252.793442</menuHeight>
+		<rememberSubcategory>True</rememberSubcategory>
+		<backgroundAlpha>0.419999987</backgroundAlpha>
+		<sortSettingsPerCategory>
+			<keys>
+				<li>Ferny_Production</li>
+				<li>Ferny_Seating</li>
+				<li>Ferny_Tables</li>
+			</keys>
+			<values>
+				<li />
+				<li />
+				<li />
+			</values>
+		</sortSettingsPerCategory>
+		<groupByTechLevelPerCategory>
+			<keys />
+			<values />
+		</groupByTechLevelPerCategory>
+	</ModSettings>
+</SettingsBlock>
