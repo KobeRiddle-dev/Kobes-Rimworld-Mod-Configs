@@ -27,6 +27,14 @@
 			<li>RecycleThis.Designator_DestroyThing</li>
 			<li>RecycleThis.Designator_RecycleThing</li>
 			<li>RimWorld.Designator_Build</li>
+			<li>KeyzAllowUtilities.Designator_HarvestGrownWood</li>
+			<li>KeyzAllowUtilities.Designator_HarvestGrown</li>
+			<li>KeyzAllowUtilities.Designator_CutGrown</li>
+			<li>KeyzAllowUtilities.Designator_StripMine</li>
+			<li>KeyzAllowUtilities.Designator_FinishOff</li>
+			<li>KeyzAllowUtilities.Designator_SelectSimilar</li>
+			<li>KeyzAllowUtilities.Designator_HaulUrgently</li>
+			<li>Shoo.Designator_Shoo</li>
 		</hiddenDesignations>
 		<leftDesignations>
 			<li>RimWorld.Designator_Forbid</li>
@@ -94,6 +102,11 @@
 						<label>Wildlife</label>
 					</li>
 				</elements>
+			</li>
+			<li Class="UINotIncluded.Widget.Configs.ButtonConfig">
+				<defName>Mechs</defName>
+				<iconPath>UI/Buttons/MainButtons/IconMechanoids</iconPath>
+				<label>Mechs</label>
 			</li>
 			<li Class="UINotIncluded.Widget.Configs.DropdownMenuConfig">
 				<defName>UINI_NMB134002243881342923</defName>
