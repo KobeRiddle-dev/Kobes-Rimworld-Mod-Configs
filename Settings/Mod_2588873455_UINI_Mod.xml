@@ -2,7 +2,6 @@
 <SettingsBlock>
 	<ModSettings Class="UINotIncluded.Settings">
 		<togglersOnTop>False</togglersOnTop>
-		<vanillaAnimals>True</vanillaAnimals>
 		<settingsChecked>True</settingsChecked>
 		<vanillaReadout>True</vanillaReadout>
 		<vanillaControlSpeed>True</vanillaControlSpeed>
@@ -35,6 +34,11 @@
 			<li>KeyzAllowUtilities.Designator_SelectSimilar</li>
 			<li>KeyzAllowUtilities.Designator_HaulUrgently</li>
 			<li>Shoo.Designator_Shoo</li>
+			<li>KeyzAllowUtilities.Designator_HarvestAllWood</li>
+			<li>KeyzAllowUtilities.Designator_HarvestAll</li>
+			<li>KeyzAllowUtilities.Designator_CutBlighted</li>
+			<li>VFESecurity.Designator_RearmTrap</li>
+			<li>RimWorld.Designator_Open</li>
 		</hiddenDesignations>
 		<leftDesignations>
 			<li>RimWorld.Designator_Forbid</li>
@@ -84,6 +88,11 @@
 						<iconPath>UI/Buttons/MainButtons/IconAssign</iconPath>
 						<label>Assign</label>
 					</li>
+					<li Class="UINotIncluded.Widget.Configs.ButtonConfig">
+						<defName>PE_Education</defName>
+						<iconPath>GD/UI/Icons/MainButton/bank</iconPath>
+						<label>Education</label>
+					</li>
 				</elements>
 			</li>
 			<li Class="UINotIncluded.Widget.Configs.DropdownMenuConfig">
@@ -126,7 +135,7 @@
 				</elements>
 			</li>
 			<li Class="UINotIncluded.Widget.Configs.ButtonConfig">
-				<defName>CM_Semi_Random_Research_MainButton_Next_Research</defName>
+				<defName>Research</defName>
 				<iconPath>UI/Buttons/MainButtons/IconResearch</iconPath>
 				<label>Research</label>
 			</li>
@@ -174,6 +183,6 @@
 				<label>Menu</label>
 			</li>
 		</bottom>
-		<lastVersion>1.1.9323.34968</lastVersion>
+		<lastVersion>1.2.9447.18333</lastVersion>
 	</ModSettings>
 </SettingsBlock>
