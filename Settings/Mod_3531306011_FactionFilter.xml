@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="Boots_SensibleFactions.SensibleFactions_Settings">
+		<allowedFactionDefNames>
+			<li>OutlanderRoughPig</li>
+			<li>VRESaurids_OutlanderRoughSaurid</li>
+			<li>OutlanderRough</li>
+			<li>VFEM2_KingdomRough</li>
+			<li>OutlanderCivil</li>
+			<li>VFEM2_KingdomCivil</li>
+			<li>VFEM2_KingdomSavage</li>
+		</allowedFactionDefNames>
+		<factionBiomeWeights />
+		<selectedFactionDefName>VFEM2_KingdomCivil</selectedFactionDefName>
+	</ModSettings>
+</SettingsBlock>

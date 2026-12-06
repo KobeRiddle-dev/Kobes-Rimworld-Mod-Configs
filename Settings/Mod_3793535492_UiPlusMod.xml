@@ -1,0 +1,228 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="VanillaUIPlus.UiPlusSettings">
+		<wrapText>True</wrapText>
+		<wrapLetterText>True</wrapLetterText>
+		<gearTabListView>True</gearTabListView>
+		<resourceOrderSimple />
+		<resourceOrderCategorized />
+		<resourceCountAll />
+		<resourceHidden />
+		<resourceParents>
+			<keys />
+			<values />
+		</resourceParents>
+		<resourceOpenCategories />
+		<quickDial>False</quickDial>
+		<quickDialFavorites>
+			<li>RimWorld.Designator_Build:Turret_Mortar</li>
+		</quickDialFavorites>
+		<defaultSchedule IsNull="True" />
+		<defaultWorkPriorities IsNull="True" />
+		<defaultAssignments IsNull="True" />
+		<defaultScheduleSlave IsNull="True" />
+		<defaultWorkPrioritiesSlave IsNull="True" />
+		<defaultAssignmentsSlave IsNull="True" />
+		<storytellerDefaults IsNull="True" />
+		<worldDefaults IsNull="True" />
+		<defaultGoodwillRewards>
+			<keys />
+			<values />
+		</defaultGoodwillRewards>
+		<defaultRoyalFavorRewards>
+			<keys />
+			<values />
+		</defaultRoyalFavorRewards>
+		<showPlayButtons>
+			<keys />
+			<values />
+		</showPlayButtons>
+		<playButtonDefaults>
+			<keys />
+			<values />
+		</playButtonDefaults>
+		<mainButtons>
+			<li>
+				<defName>MintDesignators</defName>
+				<look>TextAndIcon</look>
+				<followsMod>True</followsMod>
+			</li>
+			<li>
+				<defName>MintMenus</defName>
+				<look>TextAndIcon</look>
+				<followsMod>True</followsMod>
+			</li>
+			<li>
+				<defName>MintResearch</defName>
+				<look>TextAndIcon</look>
+				<followsMod>True</followsMod>
+			</li>
+			<li>
+				<defName>Architect</defName>
+				<look>TextAndIcon</look>
+			</li>
+			<li>
+				<defName>VUIP_Menu_1</defName>
+				<look>TextAndIcon</look>
+				<iconPath>UI/Icons/MainButtons/account-details</iconPath>
+				<label>Colonists</label>
+			</li>
+			<li>
+				<defName>Work</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+				<menu>VUIP_Menu_1</menu>
+			</li>
+			<li>
+				<defName>Schedule</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+				<iconPath>UI/Icons/MainButtons/calendar-month</iconPath>
+				<menu>VUIP_Menu_1</menu>
+			</li>
+			<li>
+				<defName>Assign</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+				<iconPath>XmlExtensions/UI/Buttons/MainButtons/MainButton_ModSettings</iconPath>
+				<menu>VUIP_Menu_1</menu>
+			</li>
+			<li>
+				<defName>PE_Education</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+				<menu>VUIP_Menu_1</menu>
+			</li>
+			<li>
+				<defName>VUIP_Menu_2</defName>
+				<look>TextAndIcon</look>
+				<iconPath>UI/Icons/MainButtons/paw</iconPath>
+				<label>Animals</label>
+			</li>
+			<li>
+				<defName>Animals</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+				<iconPath>UI/Icons/MainButtons/barn</iconPath>
+				<menu>VUIP_Menu_2</menu>
+				<label>Domesticated</label>
+			</li>
+			<li>
+				<defName>Wildlife</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+				<menu>VUIP_Menu_2</menu>
+			</li>
+			<li>
+				<defName>VUIP_Menu_3</defName>
+				<look>TextAndIcon</look>
+				<iconPath>UI/Icons/MainButtons/robot</iconPath>
+				<label>Robots</label>
+			</li>
+			<li>
+				<defName>VQE_Drones</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+				<menu>VUIP_Menu_3</menu>
+			</li>
+			<li>
+				<defName>Mechs</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+				<menu>VUIP_Menu_3</menu>
+			</li>
+			<li>
+				<defName>VUIP_Menu_4</defName>
+				<look>TextAndIcon</look>
+				<iconPath>UI/Icons/MainButtons/bed</iconPath>
+				<label>Hospitality</label>
+			</li>
+			<li>
+				<defName>Guests</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+				<menu>VUIP_Menu_4</menu>
+			</li>
+			<li>
+				<defName>Patients</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+				<menu>VUIP_Menu_4</menu>
+			</li>
+			<li>
+				<defName>Research</defName>
+				<look>TextAndIcon</look>
+			</li>
+			<li>
+				<defName>ResearchReinvented</defName>
+				<look>IconOnly</look>
+			</li>
+			<li>
+				<defName>Quests</defName>
+				<look>TextAndIcon</look>
+			</li>
+			<li>
+				<defName>World</defName>
+				<look>TextAndIcon</look>
+			</li>
+			<li>
+				<defName>VUIP_Menu_5</defName>
+				<look>TextAndIcon</look>
+				<iconPath>UI/Icons/MainButtons/bank</iconPath>
+				<label>Peoples</label>
+			</li>
+			<li>
+				<defName>XmlExtensions_MainButton_ModSettings</defName>
+				<look>TextAndIcon</look>
+				<followsMod>True</followsMod>
+			</li>
+			<li>
+				<defName>VUIP_More</defName>
+				<look>TextAndIcon</look>
+				<iconPath>UI/Icons/MainButtons/apps</iconPath>
+			</li>
+			<li>
+				<defName>Menu</defName>
+				<look>IconOnly</look>
+			</li>
+			<li>
+				<defName>Factions</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+			</li>
+			<li>
+				<defName>Ideos</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+			</li>
+			<li>
+				<defName>History</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+			</li>
+			<li>
+				<defName>ColonyHistory_Chronicle</defName>
+				<placement>Dropdown</placement>
+				<look>TextAndIcon</look>
+				<iconPath>UI/Icons/MainButtons/script-text</iconPath>
+			</li>
+			<li>
+				<defName>MintBillMenu</defName>
+				<placement>Hidden</placement>
+				<look>TextAndIcon</look>
+			</li>
+			<li>
+				<defName>NLFaceSelectTab</defName>
+				<placement>Hidden</placement>
+				<look>TextAndIcon</look>
+			</li>
+			<li>
+				<defName>MintGearMenu</defName>
+				<placement>Hidden</placement>
+				<look>TextAndIcon</look>
+			</li>
+		</mainButtons>
+		<savedWorldSearches />
+		<barBackgroundOpacity>0</barBackgroundOpacity>
+	</ModSettings>
+</SettingsBlock>
